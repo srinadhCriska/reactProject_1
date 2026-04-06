@@ -1,0 +1,32 @@
+.main-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0px 20px 0px;
+    border: 1px solid black;
+}
+.students-container{
+   display: flex;
+   width: 90%;
+   justify-content: space-around; 
+   flex-wrap: nowrap;
+}
+.description{
+   text-align: left;
+}
+.form-styles{
+  margin: 15px 0px 25px 0px;
+  display: flex;
+  gap: 10px;
+}
+.submit-btn{
+    background-color: blue;
+    border: none;
+    color: white;
+    font-size:12px;
+    cursor: pointer;
+    padding: 0px 9px 0px 9px;
+}
+
+
+
